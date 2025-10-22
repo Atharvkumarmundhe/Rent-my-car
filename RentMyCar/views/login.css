@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #12121291; /* Classic dark grey/black */
+  overflow: hidden;
+}
+
+.form-wrapper {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.form-container {
+  background: #1e1e1e; /* Dark grey form container */
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  max-width: 400px;
+  width: 100%;
+  color: white;
+}
+
+h1.title {
+  font-style: italic;
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 25px;
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background-color: #2a2a2a;
+  color: white;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+button {
+  background-color: #ffffff;
+  color: #000;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ddd;
+  color: #000;
+}
+
+.switch-link {
+  margin-top: 15px;
+  display: block;
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.9em;
+  text-align: center;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}

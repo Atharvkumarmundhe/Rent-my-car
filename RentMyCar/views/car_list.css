@@ -1,0 +1,107 @@
+/* --- Car List Section --- */
+.car-list {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+
+  opacity: 0;
+  animation: fadeSlideUp 0.7s ease forwards;
+  animation-delay: 0.3s; /* same style delay like navbar */
+}
+
+.car-list h3 {
+  color: #0a84ff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Amazon-like card layout */
+.car-card {
+  display: flex;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+  margin-bottom: 25px;
+  padding: 18px 25px;
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+  cursor: pointer;
+}
+
+.car-card:hover {
+  box-shadow: 0 6px 20px rgba(10, 132, 255, 0.6);
+  transform: translateY(-5px);
+}
+
+.car-image {
+  width: 180px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 25px;
+  flex-shrink: 0;
+}
+
+.car-details {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #eee;
+}
+
+.car-details h4 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.car-details p {
+  font-size: 15px;
+  color: #bbb;
+  margin-bottom: 6px;
+}
+
+.car-actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  margin-left: 20px;
+}
+
+.view-btn,
+.edit-btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+}
+
+.view-btn {
+  background-color: #0a84ff;
+}
+
+.view-btn:hover {
+  background-color: #006cd1;
+}
+
+.edit-btn {
+  background-color: #444;
+  color: #ddd;
+}
+
+.edit-btn:hover {
+  background-color: #666;
+}

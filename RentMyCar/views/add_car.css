@@ -1,0 +1,238 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  min-height: 100vh;
+}
+
+/* --- Navbar --- */
+.navbar {
+  background-color: #1f1f1f;
+  padding: 15px 30px;
+  border-bottom: 1px solid #333;
+  opacity: 0;
+  animation: fadeSlideUp 0.7s ease forwards;
+  animation-delay: 0.1s;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #0a84ff;
+}
+
+/* --- Form Section --- */
+.form-section {
+  max-width: 650px;
+  margin: 50px auto;
+  background-color: #1e1e1e;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease forwards;
+  animation-delay: 0.2s;
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  color: #0a84ff;
+}
+
+/* Input Grouping */
+.input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group select {
+  flex: 1;
+}
+/* Style for <select> dropdowns */
+select {
+  appearance: none; /* Removes default arrow in some browsers */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 15px;
+  margin-bottom: 18px;
+  width: 100%;
+  transition: border 0.2s, background-color 0.2s;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='10'%20height='10'%3E%3Cpolygon%20points='0,0%2010,0%205,5'%20fill='%23ccc'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 10px;
+}
+/* Inputs and Dropdowns */
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  transition: border 0.2s, background-color 0.2s;
+}
+
+input[type="text"]::placeholder,
+input[type="number"]::placeholder,
+textarea::placeholder {
+  color: #999;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+  border-color: #0a84ff;
+  background-color: #333;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+/* Upload Section */
+.upload-section {
+  margin-bottom: 25px;
+}
+
+.upload-box {
+  background-color: #2a2a2a;
+  border: 2px dashed #555;
+  border-radius: 10px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #999;
+  transition: border-color 0.2s, color 0.2s;
+  position: relative;
+  text-align: center;
+  padding: 10px;
+}
+
+.upload-box:hover {
+  border-color: #0a84ff;
+  color: #ccc;
+}
+
+.upload-box span {
+  font-size: 36px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.upload-box input[type="file"] {
+  display: none;
+}
+
+.image-status {
+  color: #00ff88;
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  background-color: #0a84ff;
+  color: #fff;
+  padding: 14px 22px;
+  border: none;
+  font-size: 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #006cd1;
+}
+
+/* Messages */
+.success,
+.error {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.success {
+  color: #4caf50;
+}
+
+.error {
+  color: #f44336;
+}
+
+
+select:focus {
+  border-color: #0a84ff;
+  background-color: #333;
+  outline: none;
+}
+
+
+/* Animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
